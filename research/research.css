@@ -37,6 +37,7 @@ nav.site-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250
 .nav-links a[aria-current="page"]{font-weight:600}
 .nav-cta{padding:8px 20px;background:var(--ink);color:var(--bg)!important;border-radius:4px;font-size:12px;font-weight:600;letter-spacing:0.02em;transition:opacity 0.15s}
 .nav-cta:hover{opacity:0.82}
+.nav-links a{white-space:nowrap}
 .btn-primary{display:inline-block;padding:13px 32px;background:var(--ink);color:var(--bg);border-radius:4px;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0.02em;text-decoration:none;transition:all 0.15s;border:none;cursor:pointer}
 .btn-primary:hover{opacity:0.82;transform:translateY(-1px)}
 .btn-secondary{display:inline-block;padding:13px 32px;background:transparent;color:var(--ink);border:1px solid var(--border);border-radius:4px;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0.02em;text-decoration:none;transition:all 0.15s}
@@ -222,4 +223,10 @@ footer.site-footer p{font-size:11px;color:var(--ink3)}
   .a-foot{padding:48px 24px 64px}
   footer.site-footer{padding:24px}
   .footer-right{display:none}
+}
+@media(max-width:420px){
+  .nav-inner{padding-left:16px;padding-right:16px}
+  .logo{gap:7px}
+  .nav-links{gap:12px}
+  .nav-cta{padding:8px 12px}
 }
