@@ -159,10 +159,18 @@ footer p{font-size:11px;color:var(--ink3)}
   .preview-body{flex-direction:column}
   .preview-side{display:none}
   .hero-ctas{flex-direction:column;align-items:center}
-  .nav-links a:not(.nav-cta){display:none}
+  .nav-links a:not(.nav-cta):not(.keep){display:none}
+  .nav-links{gap:18px}
+  .nav-links a{white-space:nowrap}
   .nav-inner,.section-divider,.preview-section{padding-left:24px;padding-right:24px}
   .cta-box{padding:36px 28px}
   .footer-right{display:none}
+}
+@media(max-width:420px){
+  .nav-inner{padding-left:16px;padding-right:16px}
+  .logo{gap:7px}
+  .nav-links{gap:12px}
+  .nav-cta{padding:8px 12px}
 }
 </style>
 </head>
@@ -179,7 +187,7 @@ footer p{font-size:11px;color:var(--ink3)}
       <a href="#solution">Solution</a>
       <a href="#how">How it works</a>
       <a href="#trust">Trust</a>
-      <a href="/research/">Research</a>
+      <a href="/research/" class="keep">Research</a>
       <a href="#pilot" class="nav-cta">Request a pilot</a>
     </div>
   </div>
